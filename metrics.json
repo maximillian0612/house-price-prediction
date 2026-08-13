@@ -1,0 +1,34 @@
+{
+  "best_model": "LinearRegression",
+  "test_metrics": {
+    "mae": 49645.49244453642,
+    "rmse": 69127.03829924985,
+    "r2": 0.635339233523819
+  },
+  "comparison_table": {
+    "LinearRegression": {
+      "mae": 49645.49244453642,
+      "rmse": 69127.03829924985,
+      "r2": 0.635339233523819
+    },
+    "RidgeCV": {
+      "mae": 49652.14287272519,
+      "rmse": 69134.96527371784,
+      "r2": 0.6352555955611361,
+      "selected_alpha": 1.0
+    },
+    "LassoCV": {
+      "mae": 49648.45937020104,
+      "rmse": 69130.57780307364,
+      "r2": 0.6353018892008644,
+      "selected_alpha": 3.1622776601683795
+    }
+  },
+  "n_train": 16512,
+  "n_test": 4128,
+  "test_size": 0.2,
+  "random_state": 42,
+  "cv_folds": 5,
+  "sklearn_version": "1.8.0",
+  "trained_at": "2026-08-13T11:50:02"
+}
