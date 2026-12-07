@@ -206,7 +206,4 @@ Python · scikit-learn · pandas · NumPy · Matplotlib · Seaborn · Streamlit 
 
 ---
 
-*Part of a 7-project AI/ML portfolio building toward AI/ML Engineer
-internship readiness. Project 1: MNIST Digit Recognition (dense neural
-network). Project 2: Iris Flower Classification (multiclass logistic
-regression).*
+Link : https://house-price-prediction-99reevmfrcxrjo5wl5uczb.streamlit.app/
